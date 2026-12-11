@@ -21,7 +21,7 @@ Bổ sung tìm theo chủ đề phương pháp, không giới hạn bệnh: `"sa
 
 ## 2. Sử dụng AI có kiểm soát (AI Review)
 
-- **Công cụ:** Claude (Anthropic), dùng để gợi ý từ khóa, tóm tắt bài và soạn bảng so sánh (chi tiết trong `docs/AI_USAGE_DECLARATION.md` và `prompts/`).
+- **Hỗ trợ trong giai đoạn soạn thảo:** AI gợi ý từ khóa, tóm tắt bài và soạn bảng so sánh. Xem [bản khai](AI_USAGE_DECLARATION.md) và [nhật ký prompt](../prompts/).
 - **Kiểm chứng tự động 100% trích dẫn (11/12/2026).** Từng tài liệu được tra trên cơ quan đăng ký DOI: Crossref (`api.crossref.org`), doi.org, trang PhysioNet; với bài không có DOI thì tra trang tạp chí. Mục đích là so tên bài, tác giả đầu, năm, tạp chí và xem bài có bị rút hay đính chính không. Kết quả ở mục 4: **22/22 tài liệu tồn tại và khớp mô tả, không bài nào bị rút (retraction) hoặc có đính chính** trong hồ sơ Crossref.
 - **Kiểm chứng nội dung (con người).** Kiểm tra tự động chỉ xác nhận bài *có thật và đúng là bài được nêu*; nó không xác nhận bài *nói đúng điều nhóm trích*. Mỗi dòng của ma trận bằng chứng (mục 3) có cột "Nhóm đối chiếu toàn văn" để thành viên tự đánh dấu sau khi đọc bản toàn văn và kiểm tra con số.
 - **Sai sót AI đã phát hiện và sửa** (xem `claims/BANG_HIEU_CHINH.csv`): con số "200 000 lượt ICU mỗi bộ" (thực tế MIMIC-IV khoảng 73 000, eICU khoảng 200 000); khoảng "20–350 lần" (đúng là 18–330 lần).

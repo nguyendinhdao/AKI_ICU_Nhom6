@@ -42,7 +42,7 @@ Issues đề xuất. Các việc đã xong trong v1.0.0 vẫn nên tạo rồi �
 | 3 | Điền phân công và bài học cá nhân (docs/08 §2.3) | docs, group-task | M3 | Cần làm |
 | 4 | GVHD xác nhận không cần phê duyệt IRB (docs/07 §4) | review, group-task | M3 | Cần làm |
 | 5 | Chạy lại `python notebooks/run_all.py` trên máy của từng thành viên | review, group-task | M4 | Cần làm |
-| 6 | Xuất poster PDF vào `reports/poster/` | docs, group-task | M4 | Cần làm |
+| 6 | Rà soát poster PDF trong `reports/poster/` | docs, group-task | M4 | Cần làm |
 | 7 | Dán nguyên văn prompt P01 vào `prompts/PROMPT_LOG.md` | docs, group-task | M3 | Cần làm |
 | 8 | Dựng cohort eICU theo định nghĩa nhãn MIMIC | data | M1 | Xong |
 | 9 | Phân tích dữ liệu khuyết: Little MCAR, chỉ báo khuyết | analysis | M1 | Xong |

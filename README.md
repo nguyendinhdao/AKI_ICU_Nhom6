@@ -60,6 +60,8 @@ flowchart LR
 
 ## 4. Cài đặt và thực thi (Setup Instructions)
 
+Các notebook và script chạy cục bộ, không cần tài khoản hay API AI. Poster có sẵn dưới dạng PDF và có thể dựng lại theo [hướng dẫn](reports/poster/README.md).
+
 **Yêu cầu:** Python 3.13; Node.js ≥ 18 (chỉ để dựng file bài báo .docx); LibreOffice (tuỳ chọn, để xuất PDF).
 
 ```bash
@@ -111,4 +113,4 @@ python notebooks/run_all.py
 - Johnson A., Pollard T., Badawi O., Raffa J. eICU Collaborative Research Database Demo (v2.0.1). PhysioNet, 2021. doi:10.13026/4mxk-na84
 - Pollard T.J. et al. The eICU Collaborative Research Database. *Sci Data* 2018;5:180178.
 
-**Sử dụng AI:** dự án có dùng Claude (Anthropic). Chi tiết ở [`docs/AI_USAGE_DECLARATION.md`](docs/AI_USAGE_DECLARATION.md) và [`prompts/`](prompts/).
+**Hồ sơ sử dụng AI trong quá trình phát triển:** [bản khai](docs/AI_USAGE_DECLARATION.md) và [nhật ký prompt](prompts/).

@@ -79,7 +79,7 @@ Công cụ: Claude (Anthropic), giao diện claude.ai. Các prompt được ghi 
 > làm cho tôi cả poster nữa
 
 - **Lý do:** sản phẩm trình bày bổ sung.
-- **Đầu ra AI:** poster A4 (artifact thiết kế trên claude.ai), xem `reports/poster/`.
+- **Đầu ra AI:** bản nháp poster A4 được thiết kế trên Claude. [Poster hiện hành](../reports/poster/) được dựng cục bộ từ các đầu ra phân tích.
 
 ### P11 · Câu hỏi bảo vệ
 

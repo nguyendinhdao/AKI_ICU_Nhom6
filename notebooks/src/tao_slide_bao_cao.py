@@ -560,7 +560,9 @@ card(sl, 7.85, 4.75, 5.0, 1.5, "Cỡ mẫu (Riley 2020; α 0.05, lực 0.80)", [
 banner(sl, 6.38, f"AUROC như nhau giữa các nhóm, nhưng ở ngưỡng chung Recall < 65 tuổi chỉ {lt.recall:.2f} so với {ge.recall:.2f} ở nhóm ≥ 65", RED, 13.5, h=0.6)
 notes(sl, "Slide dự phòng, dùng khi hội đồng hỏi về giả định, cỡ mẫu hoặc công bằng. Chi tiết: docs/02, docs/05, docs/07 và notebook 06.")
 
-prs.save(ROOT / "reports" / "slide" / "Slide_bao_cao_cuoi_ky_AKI_ICU.pptx")
+slide_dir = ROOT / "reports" / "slide"
+slide_dir.mkdir(parents=True, exist_ok=True)
+prs.save(slide_dir / "Slide_bao_cao_cuoi_ky_AKI_ICU.pptx")
 with open(ROOT / "claims" / "MINH_CHUNG_SLIDE_BAO_CAO.csv", "w", newline="", encoding="utf-8-sig") as f:
     w = csv.DictWriter(f, fieldnames=list(EVID[0].keys())); w.writeheader(); w.writerows(EVID)
 print("Đã tạo", len(prs.slides._sldIdLst), "slide;", len(EVID), "dòng minh chứng")

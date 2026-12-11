@@ -1,7 +1,11 @@
 # Poster
 
-Poster khổ A4 dọc, thiết kế trên claude.ai:
-https://claude.ai/artifact/5esbixpoeccedzmacBsTt4
+[Poster AKI–ICU Nhóm 6 (PDF khổ A4 dọc)](Poster_AKI_ICU_Nhom6.pdf)
 
-Mở liên kết và chọn xuất PDF hoặc PNG; lưu tệp xuất vào thư mục này (`Poster_AKI_ICU_Nhom6.pdf`) trước khi tạo bản phát hành.
-Mọi con số trên poster lấy từ `reports/ket_qua/` giống slide; poster không thay đổi ở v1.0.0.
+Để dựng lại poster từ các đầu ra đã lưu, chạy lệnh sau tại thư mục gốc sau khi cài các gói trong `requirements.txt`:
+
+```bash
+python notebooks/src/tao_poster.py
+```
+
+Số liệu lấy từ [dữ liệu bài báo](../ket_qua/so_lieu_bai_bao.json), còn biểu đồ aOR dùng [hình của bài báo](../hinh/bai_bao/hinh5_forest_aOR.png). Có thể dựng lại các đầu vào này bằng notebook 07.

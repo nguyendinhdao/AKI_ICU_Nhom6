@@ -85,7 +85,7 @@ for p in ROOT.rglob("*"):
     if SECRET.search(t): hits.append(str(p.relative_to(ROOT)))
     for e in EMAIL.findall(t):
         if e.endswith("hust.edu.vn"): author_mails.add(e); continue  # e-mail tác giả/GVHD in trên bài báo: chủ ý, không phải dữ liệu bệnh nhân
-        if not e.endswith(("anthropic.com", "example.com")) and "noreply" not in e: emails.append(f"{p.relative_to(ROOT)}: {e}")
+        if not e.endswith("example.com") and "noreply" not in e: emails.append(f"{p.relative_to(ROOT)}: {e}")
 envs = [str(p.relative_to(ROOT)) for p in ROOT.rglob(".env*") if ".git" not in p.parts]
 report(9, "Không rò rỉ khóa API / thông tin nhạy cảm", not hits and not envs and not emails,
        f"không có khóa API hay tệp .env; dữ liệu chỉ gồm bản demo PhysioNet đã ẩn danh; {len(author_mails)} e-mail @hust.edu.vn của tác giả/GVHD in trên bài báo (chủ ý)" if not hits and not envs and not emails else f"khóa: {hits}; .env: {envs}; e-mail: {emails[:5]}")
