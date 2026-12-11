@@ -69,7 +69,7 @@ Mã phân tích nằm trong script (một nguồn duy nhất); notebook gọi sc
 
 ## 5. Hạt giống ngẫu nhiên
 
-**`SEED = 20261121`** được khai báo ở đầu mọi script có yếu tố ngẫu nhiên (chia fold, bootstrap, nội suy đa lần, 100 seed ổn định). Sổ tay lấy ví dụ `random_seed = 42`; nhóm giữ 20261121 vì đây là seed đã dùng từ báo cáo tuần 8–12. Đổi seed sẽ làm mọi con số trên slide, bài báo và poster thay đổi theo. Độ nhạy theo seed đã được đánh giá riêng (100 seed trên MIMIC, `reports/ket_qua/09–10`).
+Các script dùng `SEED = 20261121` để tái lập phép chia fold, bootstrap và nội suy đa lần từ báo cáo tuần 8–12. Mức độ dao động theo seed được đánh giá riêng với 100 lần chạy trên MIMIC. [Kết quả kiểm tra độ nhạy](../reports/ket_qua/10_100_seed_tom_tat.csv)
 
 Các seed con được suy ra cố định từ SEED: `SEED + k` cho bộ nội suy thứ k, `SEED + 37·fold` cho từng fold, `SEED + 1` cho bootstrap kiểm định ngoài.
 

@@ -19,12 +19,11 @@ Bổ sung tìm theo chủ đề phương pháp, không giới hạn bệnh: `"sa
 
 **Theo dõi trích dẫn.** Từ Zimmerman 2019 và Qian 2021, nhóm tra ngược danh mục tham khảo và tra xuôi "cited by" để tìm Koyner 2018 và Mohamadlou 2018.
 
-## 2. Sử dụng AI có kiểm soát (AI Review)
+## 2. Kiểm chứng tài liệu tham khảo
 
-- **Hỗ trợ trong giai đoạn soạn thảo:** AI gợi ý từ khóa, tóm tắt bài và soạn bảng so sánh. Xem [bản khai](AI_USAGE_DECLARATION.md) và [nhật ký prompt](../prompts/).
-- **Kiểm chứng tự động 100% trích dẫn (11/12/2026).** Từng tài liệu được tra trên cơ quan đăng ký DOI: Crossref (`api.crossref.org`), doi.org, trang PhysioNet; với bài không có DOI thì tra trang tạp chí. Mục đích là so tên bài, tác giả đầu, năm, tạp chí và xem bài có bị rút hay đính chính không. Kết quả ở mục 4: **22/22 tài liệu tồn tại và khớp mô tả, không bài nào bị rút (retraction) hoặc có đính chính** trong hồ sơ Crossref.
-- **Kiểm chứng nội dung (con người).** Kiểm tra tự động chỉ xác nhận bài *có thật và đúng là bài được nêu*; nó không xác nhận bài *nói đúng điều nhóm trích*. Mỗi dòng của ma trận bằng chứng (mục 3) có cột "Nhóm đối chiếu toàn văn" để thành viên tự đánh dấu sau khi đọc bản toàn văn và kiểm tra con số.
-- **Sai sót AI đã phát hiện và sửa** (xem `claims/BANG_HIEU_CHINH.csv`): con số "200 000 lượt ICU mỗi bộ" (thực tế MIMIC-IV khoảng 73 000, eICU khoảng 200 000); khoảng "20–350 lần" (đúng là 18–330 lần).
+- Ngày 11/12/2026, thông tin của 22 tài liệu được đối chiếu với hồ sơ Crossref, doi.org, PhysioNet hoặc trang tạp chí. Cả 22 tài liệu khớp tên, tác giả đầu và năm công bố. Mục 4 ghi nguồn đối chiếu và giới hạn của việc kiểm tra thông báo rút bài hoặc đính chính.
+- Cỡ mẫu, thiết kế và kết quả trong ma trận ở mục 3 cần được đối chiếu với toàn văn từng bài. Thành viên đánh dấu cột cuối sau khi hoàn tất.
+- Bảng hiệu chỉnh ghi lại quy mô hai bộ đầy đủ (khoảng 73 000 lượt ICU ở MIMIC-IV và 200 000 ở eICU) và khoảng chênh lệch cỡ mẫu với các nghiên cứu đối chiếu (18–330 lần). [Bảng hiệu chỉnh](../claims/BANG_HIEU_CHINH.csv)
 
 ## 3. Ma trận bằng chứng (Evidence Matrix)
 

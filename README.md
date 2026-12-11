@@ -60,7 +60,7 @@ flowchart LR
 
 ## 4. Cài đặt và thực thi (Setup Instructions)
 
-Các notebook và script chạy cục bộ, không cần tài khoản hay API AI. Poster có sẵn dưới dạng PDF và có thể dựng lại theo [hướng dẫn](reports/poster/README.md).
+Chạy notebook và script trên máy cục bộ. Xem [poster PDF và lệnh dựng lại](reports/poster/README.md).
 
 **Yêu cầu:** Python 3.13; Node.js ≥ 18 (chỉ để dựng file bài báo .docx); LibreOffice (tuỳ chọn, để xuất PDF).
 
@@ -78,7 +78,7 @@ python notebooks/run_all.py
 
 **Kiểm tra tái lập:** `python notebooks/run_all.py --check` so mã băm mọi file CSV/JSON trong `reports/ket_qua/` với `releases/v1.0.0/MANIFEST_SHA256.csv`.
 
-**Rà soát trước khi nộp:** `python releases/kiem_tra_truoc_khi_nop.py` kiểm tra tự động danh mục 10 mục của sổ tay (thư mục, README, docs, từ điển dữ liệu, trích dẫn, giả định, khai báo AI, claim register, quét khóa bí mật).
+Chạy `python releases/kiem_tra_truoc_khi_nop.py` để đối chiếu hồ sơ nộp với danh mục của học phần.
 
 **Xuất PDF bài báo (tuỳ chọn):** `soffice --headless --convert-to pdf --outdir reports/bai_bao reports/bai_bao/Bai_bao_AKI_ICU_Nhom6.docx`.
 

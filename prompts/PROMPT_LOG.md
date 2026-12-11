@@ -1,9 +1,9 @@
 # Nhật ký prompt (Prompt Log)
 
-Công cụ: Claude (Anthropic), giao diện claude.ai. Các prompt được ghi theo đúng thứ tự trong hội thoại.
+Các prompt được ghi theo thứ tự trong hội thoại. Tên công cụ và phạm vi hỗ trợ được ghi trong [bản khai](../docs/AI_USAGE_DECLARATION.md).
 
 - **Nguyên văn**: văn bản trong khung trích dẫn là đúng chữ nhóm đã gõ, kể cả lỗi chính tả. Tên tệp đính kèm được ghi trong ngoặc vuông; `...` trong tên tệp là phần đường dẫn đã rút gọn.
-- **Tóm tắt**: prompt số 1 không còn giữ nguyên văn trong bản ghi; nội dung là tóm tắt và được đánh dấu rõ. Nhóm có thể dán nguyên văn từ lịch sử hội thoại claude.ai.
+- **Tóm tắt**: P01 được ghi dưới dạng tóm tắt. Có thể bổ sung nguyên văn từ bản ghi hội thoại gốc.
 - Cột "Kiểm chứng" ghi đầu ra đã được đối chiếu ở đâu. Phần xác nhận của từng thành viên nằm ở `docs/AI_USAGE_DECLARATION.md` mục 3.2.
 
 ---
@@ -79,7 +79,7 @@ Công cụ: Claude (Anthropic), giao diện claude.ai. Các prompt được ghi 
 > làm cho tôi cả poster nữa
 
 - **Lý do:** sản phẩm trình bày bổ sung.
-- **Đầu ra AI:** bản nháp poster A4 được thiết kế trên Claude. [Poster hiện hành](../reports/poster/) được dựng cục bộ từ các đầu ra phân tích.
+- **Đầu ra:** bản nháp poster A4. [Poster hiện hành](../reports/poster/) được dựng cục bộ từ kết quả phân tích.
 
 ### P11 · Câu hỏi bảo vệ
 
@@ -104,7 +104,7 @@ Công cụ: Claude (Anthropic), giao diện claude.ai. Các prompt được ghi 
 > dồn chỗ eICU lên MIMIC đi / đừng tách ra, hãy coi đó là tổng dữ liệu ban đầu đưa vào
 
 - **Lý do:** muốn trình bày hai nguồn như một tập dữ liệu chung cho mạch lạc.
-- **Ghi chú minh bạch:** AI lưu ý rằng các báo cáo tuần 8–12 chỉ dùng MIMIC. Hồ sơ (docs/05 mục 0, `docs/AI_USAGE_DECLARATION.md`) vì vậy ghi đúng thứ tự thời gian: eICU được bổ sung ở giai đoạn cuối.
+- Các báo cáo tuần 8–12 chỉ dùng MIMIC. eICU được bổ sung ở giai đoạn cuối. [Tiến độ phân tích](../docs/05_STATISTICAL_ANALYSIS_PLAN.md)
 
 ### P15 · Hoàn thiện theo sổ tay học phần
 

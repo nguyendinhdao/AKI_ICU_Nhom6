@@ -11,7 +11,7 @@ Mô hình chính: **M2** (logistic L2, 6 biến tĩnh + 3 biến động, nội 
 | Hiệu năng tổng thể / hiệu chuẩn | Brier, Brier so với P0 (scaled Brier), độ dốc và hệ số chặn hiệu chuẩn | Bác sĩ đọc xác suất, không chỉ thứ hạng; Van Calster và cs. (2019) |
 | Phân loại tại ngưỡng | Sensitivity (Recall), Specificity, PPV (Precision), NPV, Accuracy, F1, kèm KTC Wilson 95% | Quyết định cảnh báo / không cảnh báo |
 
-**Ngưỡng.** Định trước bằng tỷ lệ mắc của fold huấn luyện (khoảng 0,107), không tối ưu trên tập kiểm tra. Ngưỡng 0,5 khiến mô hình không cảnh báo ai cả (Recall 0%, Accuracy 89%). Đây chính là "accuracy giả": bằng đúng mô hình "luôn đoán 0".
+**Ngưỡng quyết định.** Ngưỡng bằng tỷ lệ mắc trong fold huấn luyện (khoảng 0,107). Ở ngưỡng 0,5, mô hình dự đoán mọi ca là âm tính, với recall 0% và accuracy 89%.
 
 ## 2. Kết quả và độ bất định (KTC 95%)
 

@@ -9,7 +9,7 @@
 | GDPR | Dữ liệu đã ẩn danh không còn là "dữ liệu cá nhân" theo GDPR (Điều 4(1), Recital 26), với điều kiện không tái định danh. Nhóm cam kết **không cố tái định danh** bệnh nhân, không ghép với nguồn dữ liệu ngoài. |
 | Thông tin trong repo | Chỉ chứa dữ liệu demo đã ẩn danh và dữ liệu phái sinh từ đó. Không có tệp PHI nào khác. Kết quả công bố ở mức tổng hợp (bảng, hình); không có hình hay bảng nào nêu một bệnh nhân với chi tiết có thể nhận dạng. Mã bệnh nhân xuất hiện trong bảng minh chứng (ví dụ ca thay đổi nhãn do lọc máu) là mã ẩn danh của PhysioNet. |
 | Bí mật kỹ thuật | Không có khóa API, mật khẩu hay token trong mã nguồn hoặc lịch sử commit (`.gitignore` chặn `.env`, `*.key`, `credentials*.json`; đã quét trước khi phát hành, xem `releases/v1.0.0/RELEASE_NOTES.md`). |
-| Sử dụng AI | Dữ liệu đưa cho trợ lý AI là dữ liệu demo công khai đã ẩn danh. Không có dữ liệu bệnh viện nào được gửi cho dịch vụ bên ngoài. |
+| Chia sẻ dữ liệu với dịch vụ bên ngoài | Phạm vi chia sẻ giới hạn ở các bản demo công khai đã được PhysioNet ẩn danh. |
 
 ## 2. Công bằng và thiên kiến (Fairness & Bias)
 

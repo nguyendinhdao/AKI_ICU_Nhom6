@@ -2,7 +2,7 @@
 
 ## 0. Lịch sử phiên bản của SAP (minh bạch về thời điểm)
 
-Sổ tay yêu cầu hoàn thiện SAP *trước* khi chạy kiểm định chính thức. Nhóm ghi rõ phần nào đã định trước và phần nào bổ sung sau, để người đọc đánh giá được nguy cơ p-hacking.
+Bảng dưới ghi thời điểm xác định từng phân tích để phân biệt các quyết định có trước kết quả với các kiểm tra bổ sung.
 
 | Giai đoạn | Nội dung được định trước | Ghi chú |
 |---|---|---|
