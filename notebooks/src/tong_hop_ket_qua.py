@@ -665,4 +665,4 @@ def clean(o):
 
 
 json.dump(clean(J), open(OUT / "so_lieu_slide.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-log("XONG. Kết quả ở", OUT)
+log("XONG. Kết quả ở", OUT.relative_to(ROOT))
