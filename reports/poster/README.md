@@ -1,7 +1,9 @@
 # Poster
 
-Poster khổ A4 dọc, thiết kế trên claude.ai:
-https://claude.ai/artifact/5esbixpoeccedzmacBsTt4
+Poster theo template BME Design 2025.1 (khổ 2121 × 3000 pt, tỉ lệ khổ A).
 
-Mở liên kết và chọn xuất PDF hoặc PNG; lưu tệp xuất vào thư mục này (`Poster_AKI_ICU_Nhom6.pdf`) trước khi tạo bản phát hành.
-Mọi con số trên poster lấy từ `reports/ket_qua/` giống slide; poster không thay đổi ở v1.0.0.
+- `Poster_AKI_ICU_Nhom6.pdf`: bản để in.
+- `Poster_AKI_ICU_Nhom6.pptx`: bản sửa được trong PowerPoint.
+
+Mọi con số trên poster lấy từ `reports/ket_qua/`, giống slide và bài báo.
+Hình 1 lấy từ Bufkin và cs., SAGE Open Med. 2024 (truy cập mở), có ghi nguồn trên poster.
